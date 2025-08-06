@@ -1,0 +1,142 @@
+1. Obtain a sample phishing email
+You can find phishing email samples from security websites or phishing awareness tools like:
+
+PhishTank
+
+[Email security awareness training sites]
+
+Cybersecurity blogs or forums
+These emails are usually used for educational purposes to help identify common phishing tactics.
+
+2. Examine sender's email address for spoofing
+Phishers often disguise their email addresses to look legitimate (e.g., support@micr0soft.com instead of support@microsoft.com).
+Check for:
+
+Slight typos or extra characters.
+
+Unusual domains (e.g., .ru instead of .com).
+
+3. Check email headers for discrepancies
+Use online tools like:
+
+MxToolbox Email Header Analyzer
+to detect:
+
+IP address mismatches.
+
+Unexpected “Received From” addresses.
+
+Spoofed “Return-Path” headers.
+
+4. Identify suspicious links or attachments
+Hover over links (without clicking) to view the real URL.
+Look for:
+
+Domains unrelated to the supposed sender.
+
+Shortened links (like bit.ly).
+
+Attachments with .exe, .zip, or .scr extensions (often malware).
+
+5. Look for urgent or threatening language in the email body
+Common phishing lines:
+
+“Your account will be suspended.”
+
+“Immediate action required.”
+
+“Verify your identity now.”
+These are used to scare users into clicking malicious links.
+
+6. Note any mismatched URLs
+Hover over all links to see:
+
+Whether the displayed link matches the actual URL.
+
+If the real link goes to an unrelated or suspicious domain.
+
+7. Verify presence of spelling or grammar errors
+Phishing emails often contain:
+
+Poor grammar.
+
+Awkward phrasing.
+
+Typos.
+These errors are a sign of non-professional or automated scam content.
+
+8. Summarize phishing traits found in the email
+Make a short summary like:
+
+Spoofed sender address.
+
+Threatening language.
+
+Fake login link to suspicious domain.
+
+Typos and poor grammar.
+
+
+Examples 1 :
+
+
+
+	
+	Subject: Urgent: Your Email Account Will Be Deactivated Today
+From: support@micr0soft-service.com
+Body:
+
+Dear User,
+
+We noticed suspicious activity in your email account. For your security, we will deactivate your account within 24 hours unless you verify your identity.
+
+Please click the link below to verify:
+👉 Verify Now
+
+Thank you,
+Microsoft Security Team
+
+
+
+Phishing Traits:
+
+	1)Spoofed email (micr0soft)
+
+	2)Urgent language
+
+	3)Suspicious URL
+
+	3)Fake sense of authority
+
+
+Example 2:
+
+
+
+Subject: Your Password Will Expire in 12 Hours
+From: it-admin@university-edu.org
+Body:
+
+Dear Student,
+
+Your password will expire in 12 hours. To continue using your university email, reset your password now.
+
+Reset Password
+
+Regards,
+IT Support
+
+
+
+Phishing Traits:
+
+	1)Urgency
+
+	2)Unofficial link
+
+	3)Pretends to be from a known organization
+
+
+
+
+
